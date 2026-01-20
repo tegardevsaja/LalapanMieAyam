@@ -1,0 +1,14 @@
+POST http://localhost:3000/api/users
+Content-Type: application/json
+
+{
+  "name": "Budi",
+  "nik":"083424842355",
+  "jabatan": "Direktur",
+  "gaji": "12.000.000",
+  "lembur": "0",
+  "pinjamanKaryawan": "100.000",
+  "totalPotongan": "11.900.000",
+  "totalPenghasilan": "11.900.000",
+  "gajiBersih": "11.500.000"
+}

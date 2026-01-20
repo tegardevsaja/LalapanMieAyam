@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1768917475731,
+    "name": "Budi",
+    "nik": "083424842355",
+    "jabatan": "Direktur",
+    "gaji": "12.000.000",
+    "lembur": "0",
+    "pinjamanKaryawan": "100.000",
+    "totalPotongan": "11.900.000",
+    "totalPenghasilan": "11.900.000",
+    "gajiBersih": "11.500.000"
+  },
+  {
+    "id": 1768919397741,
+    "name": "TEGAR",
+    "nik": "074235235",
+    "jabatan": "HRD",
+    "gaji": 20000000,
+    "gajiBersih": 20000000
+  },
+  {
+    "id": 1768923275572,
+    "name": "TDSAA",
+    "nik": "829352553",
+    "jabatan": "HRD",
+    "periode": "",
+    "gajiPokok": 20000000,
+    "jamLembur": 0,
+    "nominalLembur": 0,
+    "totalPenghasilan": 20000000,
+    "pinjamanKaryawan": 0,
+    "totalPotongan": 0,
+    "gajiBersih": 20000000,
+    "createdAt": "2026-01-20T15:34:35.572Z"
+  }
+]
